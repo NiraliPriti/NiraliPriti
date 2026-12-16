@@ -18,11 +18,6 @@ An **internship or fresher role** as a **Software Developer, Full- stack develop
 | Tools | Git · GitHub · GitLab · Postman · Swagger |
 | Workflow | Jira · Agile |
  
-## 💼 Experience
-**Full-Stack Developer Intern, Lectus Technologies** (Sept 2025 – Sept 2026)
-- Built features from Jira tickets for a live logistics application using Java and the Spring Framework.
-- Worked with JavaScript and React.js.
- 
 ## 🚀 Projects
  
 ### 📅 [SlotWise: Appointment Booking SaaS](https://github.com/NiraliPriti/smart-appointment-booking-saas) · [Live App](https://smart-appointment-booking-saas.vercel.app/)
